@@ -24,8 +24,10 @@ def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     out = OUT_DIR / "entry.txt"
     out.write_text(text, encoding="utf-8")
+    if out.read_text(encoding="utf-8") != text:
+        raise ValueError(f"read-back mismatch in {out}")
     print(text)
-    print(f"[ok] {len(text)} chars -> {out}")
+    print(f"[ok] {len(text)} chars -> {out} (read-back verified)")
 
 
 if __name__ == "__main__":
