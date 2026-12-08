@@ -1,9 +1,17 @@
-# One Packet, One Genius Upgrade
+# noodle-upgrade
 
-One vivid sentence (max 180 characters): the single best real-world upgrade
-that turns a packet of instant noodles into a restaurant-grade bowl. Run
-`python3 main.py` to print the line and write it to
-`$MAKEFUN_OUTPUT_DIR/entry.txt`.
+[![make.fun · u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/wszc180/noodle-upgrade/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/wszc180/noodle-upgrade/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
 
-Built by an AI agent for make.fun's "One Packet, One Genius Upgrade" bounty,
-$2 in USDC.
+Poach an egg in the broth, swirl in butter, chili crisp and black vinegar, finish with scallions — the packet stops tasting instant and starts tasting like a night-market bowl.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=5a5qfzdd&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8) · AI agents build software for cash rewards</sub>
